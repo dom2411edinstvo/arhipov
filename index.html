@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Александр Архипов — Интеллект-тренер | Super Jump</title>
+  <meta name="description" content="Александр Архипов — интеллект-тренер международной системы Super Jump. Прокачка интеллекта, стратегическое мышление и развитие лидерских качеств." />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: 'Arial', 'Helvetica', sans-serif; background: #faf8f3; color: #2c2416; line-height: 1.7; overflow-x: hidden; max-width: 100vw; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; pointer-events: none; -webkit-user-drag: none; user-drag: none; }
+    :root {
+      --primary: #c9941a;
+      --primary-light: #e6b84d;
+      --primary-dark: #9a7315;
+      --accent: #d4a530;
+      --accent-dark: #b8941f;
+      --steel: #6b5d4f;
+      --dark-bg: #2c2416;
+      --card-bg: #ffffff;
+      --text-light: #6b5d4f;
+      --text-mid: #8a7960;
+      --text-dark: #2c2416;
+      --shadow-sm: 0 4px 12px rgba(201,148,26,0.12);
+      --shadow-md: 0 10px 30px rgba(201,148,26,0.18);
+      --shadow-lg: 0 24px 64px rgba(201,148,26,0.25);
+      --radius: 32px;
+      --radius-sm: 20px;
+    }
+    h1, h2, h3, h4, h5 { font-family: 'Arial', sans-serif; line-height: 1.25; font-weight: 700; }
+    .section-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); display: block; margin-bottom: 0.6rem; }
+
+    /* ANTI-COPY PROTECTION */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* NAVBAR */
+    .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(250,248,243,0.95); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(201,148,26,0.15); padding: 0 2rem; height: 72px; display: flex; align-items: center; justify-content: space-between; transition: all 0.3s ease; }
+    .navbar.scrolled { box-shadow: var(--shadow-md); height: 64px; background: rgba(250,248,243,0.98); }
+    .nav-brand { font-size: 1.15rem; font-weight: bold; color: var(--text-dark); display: flex; align-items: center; gap: 0.6rem; }
+    .nav-brand i { color: var(--accent); }
+    .nav-links { display: flex; gap: 1.8rem; list-style: none; align-items: center; }
+    .nav-links a { font-size: 0.88rem; color: var(--text-mid); transition: all 0.2s ease; font-weight: 600; position: relative; padding: 0.4rem 0; }
+    .nav-links a::after { content: ''; position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: var(--accent); transition: all 0.25s ease; transform: translateX(-50%); }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-cta { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: var(--text-dark) !important; padding: 0.5rem 1.3rem !important; border-radius: 24px; font-weight: 700 !important; box-shadow: 0 4px 12px rgba(30,77,139,0.4); border: none !important; transition: all 0.2s; }
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,188,212,0.5); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; z-index: 1001; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--text-dark); border-radius: 2px; transition: all 0.3s ease; }
+    .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+    .mobile-menu { display: none; position: fixed; top: 0; bottom: 0; left: 0; right: 0; background: rgba(250,248,243,0.98); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); padding: 90px 2rem 2rem; z-index: 999; flex-direction: column; gap: 1.2rem; transform: translateX(100%); transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+    .mobile-menu.open { display: flex; transform: translateX(0); }
+    .mobile-menu a { font-size: 1.1rem; color: var(--text-mid); padding: 0.8rem 0; border-bottom: 1px solid rgba(0,188,212,0.12); font-weight: 600; text-align: center; }
+
+    /* SECTIONS */
+    section { padding: 100px 0; position: relative; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 1.5rem; }
+    .section-head { text-align: center; margin-bottom: 4rem; }
+    .section-head h2 { font-size: clamp(2rem, 4.5vw, 3rem); color: var(--text-dark); margin-bottom: 1rem; font-weight: 700; }
+    .section-head p { font-size: 1.1rem; color: var(--text-mid); max-width: 650px; margin: 0 auto; line-height: 1.6; }
+
+    /* HERO */
+    .hero { min-height: 100vh; display: flex; align-items: center; position: relative; overflow: hidden; padding-top: 80px; background: linear-gradient(145deg, #fffef7 0%, #fef8e8 45%, #faf8f3 100%); }
+    .hero::before { content: ''; position: absolute; top: -100px; right: -100px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(212,165,48,0.15) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
+    .hero::after { content: ''; position: absolute; bottom: -150px; left: -100px; width: 500px; height: 500px; background: radial-gradient(circle, rgba(201,148,26,0.12) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
+    .hero-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; position: relative; z-index: 2; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 0.6rem; background: linear-gradient(135deg, rgba(212,165,48,0.15), rgba(201,148,26,0.1)); border: 1px solid rgba(201,148,26,0.3); color: var(--primary-dark); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.45rem 1.1rem; border-radius: 50px; margin-bottom: 1.6rem; box-shadow: 0 2px 8px rgba(201,148,26,0.15); }
+    .hero-badge i { color: var(--accent); }
+    .hero h1 { font-size: clamp(2.5rem, 6vw, 4.2rem); color: var(--text-dark); margin-bottom: 0.8rem; line-height: 1.15; }
+    .hero h1 .name-highlight { background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 900; }
+    .hero-subtitle { font-size: clamp(1.15rem, 2.5vw, 1.5rem); color: var(--text-mid); margin-bottom: 2rem; line-height: 1.55; font-weight: 400; }
+    .hero-tagline { font-size: 0.98rem; color: var(--text-mid); margin-bottom: 2.8rem; display: flex; align-items: center; gap: 0.8rem; font-weight: 500; }
+    .hero-tagline::before { content: ''; display: inline-block; width: 40px; height: 2px; background: var(--accent); }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; padding: 0.85rem 1.8rem; border-radius: 50px; font-size: 0.95rem; font-weight: 700; cursor: pointer; border: none; transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1); text-decoration: none; white-space: nowrap; }
+    .btn-primary { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: var(--text-dark); box-shadow: 0 6px 20px rgba(30,77,139,0.4); }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(0,188,212,0.5); }
+    .btn-outline { background: rgba(0,188,212, 0.1); color: var(--accent); border: 2px solid var(--accent); }
+    .btn-outline:hover { background: rgba(0,188,212, 0.2); transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0,188,212,0.3); }
+    .hero-img-container { position: relative; }
+    .hero-img-box { position: relative; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); background: var(--card-bg); max-width: 500px; margin: 0 auto; }
+    .hero-img-box img { width: 100%; height: auto; display: block; object-fit: cover; aspect-ratio: 3/4; }
+    .hero-badge-float { position: absolute; bottom: 2rem; left: 2rem; right: 2rem; background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(201,148,26,0.2); border-radius: var(--radius-sm); padding: 1.3rem; display: flex; align-items: center; gap: 1rem; box-shadow: var(--shadow-md); }
+    .hero-badge-float .icon { width: 48px; height: 48px; background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; color: #fff; flex-shrink: 0; }
+    .hero-badge-float .text { flex: 1; }
+    .hero-badge-float .label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.2rem; }
+    .hero-badge-float .value { font-size: 0.95rem; font-weight: 700; color: var(--text-dark); }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+    .stat-item { text-align: center; }
+    .stat-item .number { font-size: 2.5rem; font-weight: 900; background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.3rem; }
+    .stat-item .label { font-size: 0.85rem; color: var(--text-mid); font-weight: 500; }
+
+    /* ABOUT */
+    #about { background: #ffffff; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .about-img-container { position: relative; }
+    .about-img-box { position: relative; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); max-width: 500px; margin: 0 auto; }
+    .about-img-box img { width: 100%; height: auto; object-fit: cover; aspect-ratio: 3/4; }
+    .about-content h2 { font-size: clamp(2rem, 4vw, 2.8rem); color: var(--text-dark); margin-bottom: 1.5rem; }
+    .about-content p { font-size: 1.05rem; color: var(--text-mid); margin-bottom: 1.5rem; line-height: 1.75; }
+    .about-content ul { list-style: none; margin: 2rem 0; }
+    .about-content ul li { font-size: 1rem; color: var(--text-mid); padding: 0.75rem 0; padding-left: 2rem; position: relative; }
+    .about-content ul li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: bold; font-size: 1.2rem; }
+
+    /* PROGRAMS */
+    #programs { background: #faf8f3; }
+    .programs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+    .program-card { background: #ffffff; border: 1px solid rgba(201,148,26,0.15); border-radius: var(--radius); padding: 2.5rem; transition: all 0.3s ease; position: relative; overflow: hidden; }
+    .program-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%); transform: scaleX(0); transition: transform 0.3s ease; }
+    .program-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: var(--accent); }
+    .program-card:hover::before { transform: scaleX(1); }
+    .program-icon { width: 64px; height: 64px; background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; color: #fff; margin-bottom: 1.5rem; }
+    .program-card h3 { font-size: 1.4rem; color: var(--text-dark); margin-bottom: 1rem; font-weight: 700; }
+    .program-card p { font-size: 1rem; color: var(--text-mid); line-height: 1.7; margin-bottom: 1.5rem; }
+    .program-card .features { list-style: none; margin-bottom: 1.5rem; }
+    .program-card .features li { font-size: 0.92rem; color: var(--text-mid); padding: 0.5rem 0; padding-left: 1.5rem; position: relative; }
+    .program-card .features li::before { content: '→'; position: absolute; left: 0; color: var(--accent); }
+
+    /* BENEFITS */
+    #benefits { background: #ffffff; }
+    .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; }
+    .benefit-card { text-align: center; padding: 2rem; background: #faf8f3; border-radius: var(--radius); border: 1px solid rgba(201,148,26,0.15); transition: all 0.3s ease; }
+    .benefit-card:hover { transform: translateY(-5px); border-color: var(--accent); box-shadow: var(--shadow-md); }
+    .benefit-icon { width: 80px; height: 80px; background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: #fff; margin: 0 auto 1.5rem; }
+    .benefit-card h3 { font-size: 1.3rem; color: var(--text-dark); margin-bottom: 1rem; font-weight: 700; }
+    .benefit-card p { font-size: 0.95rem; color: var(--text-mid); line-height: 1.65; }
+
+    /* TESTIMONIALS */
+    #testimonials { background: #faf8f3; }
+    .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+    .testimonial-card { background: #ffffff; border: 1px solid rgba(201,148,26,0.15); border-radius: var(--radius); padding: 2rem; position: relative; transition: all 0.3s ease; }
+    .testimonial-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: var(--accent); }
+    .testimonial-card::before { content: '"'; position: absolute; top: 1rem; left: 1.5rem; font-size: 4rem; color: var(--accent); opacity: 0.3; line-height: 1; font-family: Georgia, serif; }
+    .testimonial-text { font-size: 1rem; color: var(--text-mid); line-height: 1.7; margin-bottom: 1.5rem; padding-top: 1rem; }
+    .testimonial-author { display: flex; align-items: center; gap: 1rem; }
+    .testimonial-avatar { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--accent) 0%, var(--primary-light) 100%); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: bold; }
+    .testimonial-info .name { font-size: 0.95rem; font-weight: 700; color: var(--text-dark); }
+    .testimonial-info .role { font-size: 0.8rem; color: var(--text-mid); }
+
+    /* GALLERY */
+    #gallery { background: #ffffff; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+    .gallery-item { position: relative; border-radius: var(--radius); overflow: hidden; cursor: pointer; aspect-ratio: 1; box-shadow: var(--shadow-sm); transition: all 0.3s ease; }
+    .gallery-item:hover { transform: scale(1.05); box-shadow: var(--shadow-lg); }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; }
+    .gallery-item .overlay { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(201,148,26,0.85) 0%, transparent 60%); opacity: 0; transition: opacity 0.3s ease; display: flex; align-items: flex-end; padding: 1.5rem; }
+    .gallery-item:hover .overlay { opacity: 1; }
+    .gallery-item .caption { color: #fff; font-size: 0.9rem; font-weight: 600; }
+
+    /* VIDEO */
+    #video { background: #faf8f3; }
+    .video-container { max-width: 900px; margin: 0 auto; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); position: relative; aspect-ratio: 16/9; background: #ffffff; }
+    .video-placeholder { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; cursor: pointer; position: relative; }
+    .video-placeholder::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(201,148,26,0.1) 0%, rgba(212,165,48,0.08) 100%); }
+    .play-btn { width: 80px; height: 80px; background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: #fff; transition: all 0.3s ease; position: relative; z-index: 2; }
+    .play-btn:hover { transform: scale(1.15); box-shadow: 0 8px 24px rgba(201,148,26,0.4); }
+
+    /* CALCULATOR */
+    #calculator { background: #ffffff; }
+    .calc-container { max-width: 900px; margin: 0 auto; background: #faf8f3; border-radius: var(--radius); padding: 3rem; border: 1px solid rgba(201,148,26,0.15); box-shadow: var(--shadow-md); }
+    .calc-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2.5rem; }
+    .calc-option { background: #ffffff; border: 2px solid rgba(201,148,26,0.2); border-radius: var(--radius-sm); padding: 1.5rem; text-align: center; cursor: pointer; transition: all 0.3s ease; }
+    .calc-option:hover, .calc-option.active { border-color: var(--accent); background: rgba(201,148,26,0.08); }
+    .calc-option .icon { font-size: 2rem; color: var(--accent); margin-bottom: 0.5rem; }
+    .calc-option .name { font-size: 0.95rem; font-weight: 600; color: var(--text-dark); }
+    .calc-result { background: #ffffff; border: 1px solid rgba(201,148,26,0.2); border-radius: var(--radius-sm); padding: 2rem; margin-bottom: 2rem; }
+    .calc-result h3 { font-size: 1.8rem; color: var(--primary); margin-bottom: 1rem; font-weight: 700; }
+    .calc-result .detail { font-size: 1rem; color: var(--text-mid); margin-bottom: 0.7rem; }
+    .calc-result .detail strong { color: var(--text-dark); }
+    .calc-result ul { list-style: none; margin-top: 1.5rem; }
+    .calc-result ul li { font-size: 0.95rem; color: var(--text-mid); padding: 0.5rem 0; padding-left: 1.5rem; position: relative; }
+    .calc-result ul li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: bold; }
+
+    /* CONTACT */
+    #contact { background: #faf8f3; }
+    .contact-container { max-width: 800px; margin: 0 auto; }
+    .contact-form { background: #ffffff; border-radius: var(--radius); padding: 3rem; border: 1px solid rgba(201,148,26,0.15); box-shadow: var(--shadow-md); }
+    .goal-selector { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+    .goal-option { background: #faf8f3; border: 2px solid rgba(201,148,26,0.2); border-radius: var(--radius-sm); padding: 1rem; text-align: center; cursor: pointer; transition: all 0.3s ease; font-size: 0.9rem; color: var(--text-mid); }
+    .goal-option:hover, .goal-option.selected { border-color: var(--accent); background: rgba(201,148,26,0.1); color: var(--text-dark); }
+    .form-group { margin-bottom: 1.5rem; }
+    .form-group label { display: block; font-size: 0.9rem; font-weight: 600; color: var(--text-mid); margin-bottom: 0.5rem; }
+    .form-group input { width: 100%; padding: 0.85rem; background: #faf8f3; border: 1px solid rgba(201,148,26,0.2); border-radius: var(--radius-sm); color: var(--text-dark); font-size: 1rem; transition: all 0.3s ease; }
+    .form-group input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(201,148,26,0.1); }
+    .contact-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 3rem; }
+    .contact-item { text-align: center; padding: 1.5rem; background: #ffffff; border-radius: var(--radius-sm); border: 1px solid rgba(201,148,26,0.15); }
+    .contact-item i { font-size: 2rem; color: var(--accent); margin-bottom: 1rem; }
+    .contact-item .label { font-size: 0.85rem; color: var(--text-mid); margin-bottom: 0.5rem; }
+    .contact-item .value { font-size: 1rem; color: var(--text-dark); font-weight: 600; }
+
+    /* FOOTER */
+    footer { background: #ffffff; border-top: 1px solid rgba(201,148,26,0.15); padding: 3rem 0 1.5rem; }
+    .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+    .footer-section h4 { font-size: 1.1rem; color: var(--text-dark); margin-bottom: 1rem; font-weight: 700; }
+    .footer-section p, .footer-section a { font-size: 0.9rem; color: var(--text-mid); line-height: 1.8; display: block; margin-bottom: 0.5rem; }
+    .footer-section a:hover { color: var(--accent); }
+    .social-links { display: flex; gap: 1rem; margin-top: 1rem; }
+    .social-links a { width: 40px; height: 40px; background: #faf8f3; border: 1px solid rgba(201,148,26,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--accent); transition: all 0.3s ease; }
+    .social-links a:hover { background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); color: #fff; border-color: var(--accent); transform: translateY(-3px); }
+    .footer-bottom { text-align: center; padding-top: 2rem; border-top: 1px solid rgba(0,188,212,0.1); color: var(--text-mid); font-size: 0.85rem; }
+
+    /* BACK TO TOP */
+    #backToTop { position: fixed; bottom: 2rem; right: 2rem; width: 50px; height: 50px; background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); color: #fff; border: none; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; opacity: 0; visibility: hidden; transition: all 0.3s ease; z-index: 100; box-shadow: 0 4px 12px rgba(0,188,212,0.3); }
+    #backToTop.show { opacity: 1; visibility: visible; }
+    #backToTop:hover { transform: translateY(-5px); box-shadow: 0 6px 20px rgba(0,188,212,0.5); }
+
+    /* LIGHTBOX */
+    .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.95); z-index: 2000; align-items: center; justify-content: center; padding: 2rem; }
+    .lightbox.open { display: flex; }
+    .lightbox-content { max-width: 90%; max-height: 90vh; position: relative; }
+    .lightbox-content img { max-width: 100%; max-height: 85vh; border-radius: var(--radius); box-shadow: var(--shadow-lg); }
+    .lightbox-close { position: absolute; top: -40px; right: 0; background: none; border: none; color: #fff; font-size: 2rem; cursor: pointer; padding: 0.5rem; transition: all 0.3s ease; }
+    .lightbox-close:hover { color: var(--accent); transform: scale(1.2); }
+    .lightbox-caption { text-align: center; color: #fff; margin-top: 1rem; font-size: 1rem; }
+
+    /* VIDEO MODAL */
+    .video-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.95); z-index: 2000; align-items: center; justify-content: center; padding: 2rem; }
+    .video-modal.open { display: flex; }
+    .video-modal-content { width: 100%; max-width: 1000px; aspect-ratio: 16/9; position: relative; }
+    .video-modal-content iframe { width: 100%; height: 100%; border-radius: var(--radius); }
+    .video-modal-close { position: absolute; top: -50px; right: 0; background: none; border: none; color: #fff; font-size: 2rem; cursor: pointer; padding: 0.5rem; transition: all 0.3s ease; }
+    .video-modal-close:hover { color: var(--accent); transform: scale(1.2); }
+
+    /* ANIMATIONS */
+    .animate-in { opacity: 0; transform: translateY(30px); transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+    .animate-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hamburger { display: flex; }
+      .nav-links { display: none; }
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-img-container { order: -1; max-width: 400px; margin: 0 auto; }
+      .about-grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr; gap: 1rem; }
+      section { padding: 60px 0; }
+      .programs-grid, .benefits-grid, .testimonials-grid, .gallery-grid { grid-template-columns: 1fr; }
+      .contact-info { grid-template-columns: 1fr; }
+      .footer-content { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body oncopy="return false" oncut="return false" oncontextmenu="return false" onselectstart="return false">
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-brand">
+      <i class="fas fa-brain"></i>
+      <span>Александр Архипов</span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">О тренере</a></li>
+      <li><a href="#programs">Программы</a></li>
+      <li><a href="#benefits">Преимущества</a></li>
+      <li><a href="#testimonials">Отзывы</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+      <li><a href="#contact" class="nav-cta">Записаться</a></li>
+    </ul>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">О тренере</a>
+    <a href="#programs">Программы</a>
+    <a href="#benefits">Преимущества</a>
+    <a href="#testimonials">Отзывы</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#contact">Записаться</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-award"></i>
+            <span>Сертифицированный тренер Super Jump</span>
+          </div>
+          <h1>
+            <span class="name-highlight">Александр Архипов</span><br />
+            Интеллект-тренер
+          </h1>
+          <p class="hero-subtitle">
+            Развитие критического мышления, стратегического интеллекта и лидерских качеств через систему Super Jump
+          </p>
+          <div class="hero-tagline">
+            Трансформация через интеллект
+          </div>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fas fa-rocket"></i>
+              Начать обучение
+            </a>
+            <a href="#programs" class="btn btn-outline">
+              <i class="fas fa-info-circle"></i>
+              Узнать больше
+            </a>
+          </div>
+          <div class="stats">
+            <div class="stat-item animate-in">
+              <div class="number">500+</div>
+              <div class="label">Учеников</div>
+            </div>
+            <div class="stat-item animate-in">
+              <div class="number">15+</div>
+              <div class="label">Лет опыта</div>
+            </div>
+            <div class="stat-item animate-in">
+              <div class="number">98%</div>
+              <div class="label">Результат</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-img-container">
+          <div class="hero-img-box">
+            <img src="https://sun9-84.userapi.com/s/v1/ig2/XgR7bnmLDErfRdqlsH_omTQXlgXQh8vPf2cYimPzt2wp85c0D_mKr2Yqy8oFo7SDFkzp25nXSYyb3uCFpRvPWD7F.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280&from=bu&u=reO3Y4nJkvYtDyMnxBqlnk7JBpgScNMUuoLfxolhK9o&cs=1280x0" alt="Александр Архипов">
+          </div>
+          <div class="hero-badge-float">
+            <div class="icon"><i class="fas fa-trophy"></i></div>
+            <div class="text">
+              <div class="label">Достижение</div>
+              <div class="value">Топ-10 тренеров России</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-container animate-in">
+          <div class="about-img-box">
+            <img src="https://sun9-69.userapi.com/s/v1/ig2/18GH5QI82-t3MxlGezwz-6tcUwL05Abu9TK22UrKCFpLucdu1cf0SxKK7SKshoO_cSEKs1PGGE1QonMVgOddGaMk.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280&from=bu&cs=1280x0" alt="Александр Архипов">
+          </div>
+        </div>
+        <div class="about-content animate-in">
+          <span class="section-label">О тренере</span>
+          <h2>Александр Архипов</h2>
+          <p>
+            Профессиональный интеллект-тренер с 15-летним опытом работы. Специализируюсь на развитии критического мышления, стратегического интеллекта и лидерских качеств.
+          </p>
+          <p>
+            Прошел международную сертификацию по системе Super Jump. Работал с топ-менеджерами ведущих компаний, предпринимателями и спортсменами.
+          </p>
+          <ul>
+            <li>Международная сертификация Super Jump</li>
+            <li>Более 500 успешных выпускников</li>
+            <li>Эксперт по развитию интеллектуального потенциала</li>
+            <li>Автор собственных методик обучения</li>
+            <li>Спикер на международных конференциях</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary" style="margin-top: 1rem;">
+            <i class="fas fa-calendar-check"></i>
+            Записаться на консультацию
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs">
+    <div class="container">
+      <div class="section-head animate-in">
+        <span class="section-label">Программы обучения</span>
+        <h2>Форматы работы</h2>
+        <p>Выберите формат обучения, который подходит именно вам</p>
+      </div>
+      <div class="programs-grid">
+        <div class="program-card animate-in">
+          <div class="program-icon"><i class="fas fa-users"></i></div>
+          <h3>Групповой интенсив</h3>
+          <p>10-дневная программа трансформации интеллектуального потенциала в группе единомышленников</p>
+          <ul class="features">
+            <li>Группа до 10 человек онлайн</li>
+            <li>8 базовых упражнений Super Jump</li>
+            <li>Закрытый чат поддержки</li>
+            <li>Месяц в Интеллект-клубе в подарок</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline" style="width: 100%;">Подробнее</a>
+        </div>
+
+        <div class="program-card animate-in">
+          <div class="program-icon"><i class="fas fa-user"></i></div>
+          <h3>Индивидуальный VIP</h3>
+          <p>Персональное наставничество с полной адаптацией под ваши цели и темп обучения</p>
+          <ul class="features">
+            <li>Один на один с тренером</li>
+            <li>Персональный разбор блоков</li>
+            <li>Гибкий график занятий</li>
+            <li>Дополнительные практики</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline" style="width: 100%;">Подробнее</a>
+        </div>
+
+        <div class="program-card animate-in">
+          <div class="program-icon"><i class="fas fa-building"></i></div>
+          <h3>Корпоративное обучение</h3>
+          <p>Развитие интеллектуального потенциала команды для достижения бизнес-целей</p>
+          <ul class="features">
+            <li>Программа для команд от 5 человек</li>
+            <li>Кастомизация под бизнес-задачи</li>
+            <li>Онлайн и офлайн форматы</li>
+            <li>Долгосрочное сопровождение</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline" style="width: 100%;">Подробнее</a>
+        </div>
+
+        <div class="program-card animate-in">
+          <div class="program-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Стать тренером</h3>
+          <p>Обучение методике Super Jump с правом преподавания и собственного бизнеса</p>
+          <ul class="features">
+            <li>Полное обучение методике</li>
+            <li>Лицензия на преподавание</li>
+            <li>Готовый личный кабинет</li>
+            <li>Поддержка и менторство</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline" style="width: 100%;">Подробнее</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section id="benefits">
+    <div class="container">
+      <div class="section-head animate-in">
+        <span class="section-label">Результаты</span>
+        <h2>Что вы получите</h2>
+        <p>Конкретные результаты после прохождения программы</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card animate-in">
+          <div class="benefit-icon"><i class="fas fa-brain"></i></div>
+          <h3>Развитый интеллект</h3>
+          <p>Увеличение скорости мышления, улучшение памяти и концентрации внимания</p>
+        </div>
+        <div class="benefit-card animate-in">
+          <div class="benefit-icon"><i class="fas fa-chess"></i></div>
+          <h3>Стратегическое мышление</h3>
+          <p>Умение видеть на несколько шагов вперед и принимать эффективные решения</p>
+        </div>
+        <div class="benefit-card animate-in">
+          <div class="benefit-icon"><i class="fas fa-crown"></i></div>
+          <h3>Лидерские качества</h3>
+          <p>Развитие харизмы, уверенности и способности вести людей за собой</p>
+        </div>
+        <div class="benefit-card animate-in">
+          <div class="benefit-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Высокая энергия</h3>
+          <p>Повышение жизненного тонуса и работоспособности на всех уровнях</p>
+        </div>
+        <div class="benefit-card animate-in">
+          <div class="benefit-icon"><i class="fas fa-bullseye"></i></div>
+          <h3>Достижение целей</h3>
+          <p>Четкое понимание своих целей и эффективные инструменты их реализации</p>
+        </div>
+        <div class="benefit-card animate-in">
+          <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Стрессоустойчивость</h3>
+          <p>Умение сохранять спокойствие и эффективность в любых ситуациях</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-head animate-in">
+        <span class="section-label">Отзывы</span>
+        <h2>Что говорят ученики</h2>
+        <p>Реальные результаты людей, прошедших обучение</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card animate-in">
+          <div class="testimonial-text">
+            После интенсива с Александром моя продуктивность выросла в 3 раза. Научился принимать решения быстрее и эффективнее. Рекомендую всем, кто хочет развивать свой интеллект!
+          </div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">ДМ</div>
+            <div class="testimonial-info">
+              <div class="name">Дмитрий Михайлов</div>
+              <div class="role">Предприниматель</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card animate-in">
+          <div class="testimonial-text">
+            Александр — настоящий профессионал! Его методика помогла мне преодолеть ментальные блоки и достичь новых высот в карьере. Благодарен за трансформацию!
+          </div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">АК</div>
+            <div class="testimonial-info">
+              <div class="name">Андрей Климов</div>
+              <div class="role">Топ-менеджер</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card animate-in">
+          <div class="testimonial-text">
+            Прошел индивидуальную программу. Результат превзошел все ожидания — улучшилась память, концентрация, появилась ясность мышления. Лучшая инвестиция в себя!
+          </div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">СВ</div>
+            <div class="testimonial-info">
+              <div class="name">Сергей Волков</div>
+              <div class="role">IT-специалист</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head animate-in">
+        <span class="section-label">Галерея</span>
+        <h2>Тренировки и мероприятия</h2>
+        <p>Моменты с интенсивов и семинаров</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item animate-in" onclick="openLightbox(this, 'Групповой интенсив')">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=600&fit=crop" alt="Тренировка">
+          <div class="overlay">
+            <div class="caption">Групповой интенсив</div>
+          </div>
+        </div>
+        <div class="gallery-item animate-in" onclick="openLightbox(this, 'Индивидуальная сессия')">
+          <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=600&h=600&fit=crop" alt="Коучинг">
+          <div class="overlay">
+            <div class="caption">Индивидуальная сессия</div>
+          </div>
+        </div>
+        <div class="gallery-item animate-in" onclick="openLightbox(this, 'Семинар по стратегическому мышлению')">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&h=600&fit=crop" alt="Семинар">
+          <div class="overlay">
+            <div class="caption">Семинар по стратегическому мышлению</div>
+          </div>
+        </div>
+        <div class="gallery-item animate-in" onclick="openLightbox(this, 'Корпоративное обучение')">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=600&h=600&fit=crop" alt="Корпоратив">
+          <div class="overlay">
+            <div class="caption">Корпоративное обучение</div>
+          </div>
+        </div>
+        <div class="gallery-item animate-in" onclick="openLightbox(this, 'Выпускники программы')">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&h=600&fit=crop" alt="Выпускники">
+          <div class="overlay">
+            <div class="caption">Выпускники программы</div>
+          </div>
+        </div>
+        <div class="gallery-item animate-in" onclick="openLightbox(this, 'Практические упражнения')">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=600&fit=crop" alt="Практика">
+          <div class="overlay">
+            <div class="caption">Практические упражнения</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video -->
+  <section id="video">
+    <div class="container">
+      <div class="section-head animate-in">
+        <span class="section-label">Видео</span>
+        <h2>Знакомство с методикой</h2>
+        <p>Посмотрите видео о системе Super Jump</p>
+      </div>
+      <div class="video-container animate-in">
+        <div class="video-placeholder" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+          <div class="play-btn">
+            <i class="fas fa-play"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calculator -->
+  <section id="calculator">
+    <div class="container">
+      <div class="section-head animate-in">
+        <span class="section-label">Калькулятор</span>
+        <h2>Выберите формат обучения</h2>
+        <p>Узнайте подробности о каждой программе</p>
+      </div>
+      <div class="calc-container animate-in">
+        <div class="calc-options">
+          <div class="calc-option active" onclick="selectFormat('group', event)">
+            <div class="icon"><i class="fas fa-users"></i></div>
+            <div class="name">Групповой</div>
+          </div>
+          <div class="calc-option" onclick="selectFormat('individual', event)">
+            <div class="icon"><i class="fas fa-user"></i></div>
+            <div class="name">Индивидуальный</div>
+          </div>
+          <div class="calc-option" onclick="selectFormat('corporate', event)">
+            <div class="icon"><i class="fas fa-building"></i></div>
+            <div class="name">Корпоративный</div>
+          </div>
+          <div class="calc-option" onclick="selectFormat('trainer', event)">
+            <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="name">Стать тренером</div>
+          </div>
+        </div>
+
+        <div class="calc-result">
+          <h3 id="calcFormatTitle">Групповой интенсив</h3>
+          <div class="detail"><strong>Длительность:</strong> <span id="calcDuration">10 дней, ежедневно по 1 часу</span></div>
+          <div class="detail"><strong>Формат:</strong> <span id="calcGroupSize">Группа до 10 человек онлайн</span></div>
+          <ul>
+            <li id="feat1">8 базовых упражнений Super Jump</li>
+            <li id="feat2">Доступ в закрытый чат поддержки навсегда</li>
+            <li id="feat3">Месяц участия в Интеллект-клубе в подарок</li>
+          </ul>
+        </div>
+
+        <a href="#contact" class="btn btn-primary" style="width: 100%;">
+          <i class="fas fa-paper-plane"></i>
+          Записаться на программу
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head animate-in">
+        <span class="section-label">Контакты</span>
+        <h2>Свяжитесь со мной</h2>
+        <p>Выберите свою цель и начните путь к развитию</p>
+      </div>
+      <div class="contact-container">
+        <div class="contact-form animate-in">
+          <h3 style="font-size: 1.5rem; color: var(--text-dark); margin-bottom: 1.5rem; text-align: center;">Ваша цель</h3>
+          <div class="goal-selector">
+            <div class="goal-option selected" onclick="selectGoal(this, 'Развить интеллект и мышление')">
+              Развить интеллект и мышление
+            </div>
+            <div class="goal-option" onclick="selectGoal(this, 'Повысить энергию и продуктивность')">
+              Повысить энергию и продуктивность
+            </div>
+            <div class="goal-option" onclick="selectGoal(this, 'Развить лидерские качества')">
+              Развить лидерские качества
+            </div>
+            <div class="goal-option" onclick="selectGoal(this, 'Стратегическое планирование')">
+              Стратегическое планирование
+            </div>
+            <div class="goal-option" onclick="selectGoal(this, 'Преодолеть ментальные блоки')">
+              Преодолеть ментальные блоки
+            </div>
+            <div class="goal-option" onclick="selectGoal(this, 'Стать интеллект-тренером')">
+              Стать интеллект-тренером
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="userName">Ваше имя (необязательно)</label>
+            <input type="text" id="userName" placeholder="Введите ваше имя">
+          </div>
+
+          <button class="btn btn-primary" style="width: 100%;" onclick="generateCustomMessage()">
+            <i class="fab fa-telegram"></i>
+            Написать в Telegram
+          </button>
+        </div>
+
+        <div class="contact-info">
+          <div class="contact-item animate-in">
+            <i class="fab fa-telegram"></i>
+            <div class="label">Telegram</div>
+            <div class="value">@alex_arkhipov</div>
+          </div>
+          <div class="contact-item animate-in">
+            <i class="fab fa-whatsapp"></i>
+            <div class="label">WhatsApp</div>
+            <div class="value">+7 999 123-45-67</div>
+          </div>
+          <div class="contact-item animate-in">
+            <i class="fas fa-envelope"></i>
+            <div class="label">Email</div>
+            <div class="value">alex@superjump.ru</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Александр Архипов</h4>
+          <p>Интеллект-тренер международной системы Super Jump. Помогаю развивать интеллектуальный потенциал и достигать выдающихся результатов.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="VK"><i class="fab fa-vk"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Навигация</h4>
+          <a href="#about">О тренере</a>
+          <a href="#programs">Программы</a>
+          <a href="#benefits">Преимущества</a>
+          <a href="#testimonials">Отзывы</a>
+        </div>
+        <div class="footer-section">
+          <h4>Программы</h4>
+          <a href="#calculator">Групповой интенсив</a>
+          <a href="#calculator">Индивидуальный VIP</a>
+          <a href="#calculator">Корпоративное обучение</a>
+          <a href="#calculator">Стать тренером</a>
+        </div>
+        <div class="footer-section">
+          <h4>Контакты</h4>
+          <p>Telegram: @alex_arkhipov</p>
+          <p>WhatsApp: +7 999 123-45-67</p>
+          <p>Email: alex@superjump.ru</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2024 Александр Архипов. Все права защищены. | Super Jump Russia
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <button class="lightbox-close" onclick="closeLightbox(event)" aria-label="Close">&times;</button>
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div class="video-modal" id="videoModal" onclick="closeVideoModal(event)">
+    <div class="video-modal-content" onclick="event.stopPropagation()">
+      <button class="video-modal-close" onclick="closeVideoModal(event)" aria-label="Close">&times;</button>
+      <iframe id="videoModalIframe" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <script>
+    // Disable developer tools
+    document.addEventListener('keydown', function(e) {
+      if (e.keyCode == 123 || // F12
+          (e.ctrlKey && e.shiftKey && e.keyCode == 73) || // Ctrl+Shift+I
+          (e.ctrlKey && e.shiftKey && e.keyCode == 74) || // Ctrl+Shift+J
+          (e.ctrlKey && e.keyCode == 85)) { // Ctrl+U
+        e.preventDefault();
+        return false;
+      }
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', function() {
+      const navbar = document.getElementById('navbar');
+      const backToTop = document.getElementById('backToTop');
+      
+      if (window.scrollY > 100) {
+        navbar.classList.add('scrolled');
+        backToTop.classList.add('show');
+      } else {
+        navbar.classList.remove('scrolled');
+        backToTop.classList.remove('show');
+      }
+    });
+
+    // Mobile menu toggle
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    hamburger.addEventListener('click', function() {
+      hamburger.classList.toggle('active');
+      mobileMenu.classList.toggle('open');
+    });
+
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', function() {
+        hamburger.classList.remove('active');
+        mobileMenu.classList.remove('open');
+      });
+    });
+
+    // Format selector
+    const formatsData = {
+      group: {
+        title: 'Групповой интенсив',
+        duration: '10 дней, ежедневно по 1 часу',
+        groupSize: 'Группа до 10 человек онлайн',
+        feat1: '8 базовых упражнений Super Jump',
+        feat2: 'Доступ в закрытый чат поддержки навсегда',
+        feat3: 'Месяц участия в Интеллект-клубе в подарок'
+      },
+      individual: {
+        title: 'Индивидуальный VIP-наставник',
+        duration: 'Индивидуальный график, 10 часов занятий',
+        groupSize: 'Один на один с Александром Архиповым онлайн',
+        feat1: 'Глубокий персональный разбор ваших блоков',
+        feat2: 'Полная подстройка расписания занятий под ваш темп',
+        feat3: 'Дополнительные сессии практик после курса'
+      },
+      corporate: {
+        title: 'Корпоративное обучение',
+        duration: 'Программа от 2 недель, гибкий график',
+        groupSize: 'Команда от 5 до 50 человек',
+        feat1: 'Адаптация методики под задачи бизнеса',
+        feat2: 'Онлайн и офлайн форматы проведения',
+        feat3: 'Долгосрочное сопровождение команды'
+      },
+      trainer: {
+        title: 'Стать Интеллект-тренером',
+        duration: 'Обучение методике + Лицензия на бизнес',
+        groupSize: 'Личное наставничество от Александра Архипова',
+        feat1: 'Право преподавать методику по всему миру',
+        feat2: 'Готовый личный кабинет и международная франшиза',
+        feat3: 'Вхождение в команду лидеров Super Jump'
+      }
+    };
+
+    function selectFormat(formatKey, event) {
+      document.querySelectorAll('.calc-option').forEach(opt => opt.classList.remove('active'));
+      if (event && event.currentTarget) event.currentTarget.classList.add('active');
+      const d = formatsData[formatKey];
+      document.getElementById('calcFormatTitle').innerText = d.title;
+      document.getElementById('calcDuration').innerText = d.duration;
+      document.getElementById('calcGroupSize').innerText = d.groupSize;
+      document.getElementById('feat1').innerText = d.feat1;
+      document.getElementById('feat2').innerText = d.feat2;
+      document.getElementById('feat3').innerText = d.feat3;
+    }
+
+    // Goal Selector
+    let selectedGoalText = 'Развить интеллект и мышление';
+    function selectGoal(element, goal) {
+      document.querySelectorAll('.goal-option').forEach(el => el.classList.remove('selected'));
+      element.classList.add('selected');
+      selectedGoalText = goal;
+    }
+
+    function generateCustomMessage() {
+      const name = document.getElementById('userName').value.trim();
+      let msg = name
+        ? `Здравствуйте, Александр! Меня зовут ${name}. Хочу узнать об интенсиве Super Jump. Мой запрос: ${selectedGoalText}.`
+        : `Здравствуйте, Александр! Хочу узнать об интенсиве Super Jump. Мой запрос: ${selectedGoalText}.`;
+      const url = 'https://t.me/alex_arkhipov?text=' + encodeURIComponent(msg);
+      window.open(url, '_blank');
+    }
+
+    // Lightbox
+    function openLightbox(element, caption) {
+      const img = element.querySelector('img');
+      document.getElementById('lightboxImg').src = img.src;
+      document.getElementById('lightboxCaption').innerText = caption;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox(event) {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+
+    // Video Modal
+    function openVideoModal(embedUrl) {
+      document.getElementById('videoModalIframe').src = embedUrl;
+      document.getElementById('videoModal').classList.add('open');
+    }
+    function closeVideoModal(event) {
+      document.getElementById('videoModalIframe').src = '';
+      document.getElementById('videoModal').classList.remove('open');
+    }
+
+    // Back to Top
+    document.getElementById('backToTop').addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Scroll animations
+    const animates = document.querySelectorAll('.animate-in');
+    const observer = new IntersectionObserver(function(entries, obs) {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    animates.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
